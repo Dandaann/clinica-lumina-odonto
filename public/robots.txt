@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dandaann.github.io/clinica-lumina-odonto/sitemap.xml
